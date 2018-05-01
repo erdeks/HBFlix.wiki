@@ -68,14 +68,14 @@
 
 # Horas para realizar las tareas:
 
-1. Pantalla login -------------------------4h
+1. Pantalla login ---------------------------4h
 2. Pantalla Registro ----------------------5h
-3. Pantalla Inicio ------------------------12h
-4. Pantalla detalle de pelicula/serie -----4h
-5. Pantalla de géneros --------------------5h
-6. Pantalla de un género concreto ---------10h 
+3. Pantalla Inicio --------------------------12h
+4. Pantalla detalle de pelicula/serie --4h
+5. Pantalla de géneros ------------------5h
+6. Pantalla de un género concreto ----10h 
 7. Pantalla de Años -----------------------5h
-8. Pantalla de un año concreto ------------10h
+8. Pantalla de un año concreto --------10h
 9. Pantalla perfil usuario ----------------4h
 
 
