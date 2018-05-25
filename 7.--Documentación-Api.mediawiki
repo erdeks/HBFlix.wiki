@@ -1,4 +1,4 @@
-1.- Login
+<h3>1.- Login</h3>
 {|class="wikitable" style="border-collapse:collapse;"
 !colspan="3"| GET &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; http://hbflix.tk/api/login/{email}/{password}
 |-
@@ -27,7 +27,7 @@
 | Devuelve el email que usamos al registrarnos.
 |-
 |}
-2.- Pantalla Inicio
+<h3>2.- Pantalla Inicio</h3>
 {|class="wikitable" style="border-collapse:collapse;"
 !colspan="3"| GET &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; http://hbflix.tk/api/inicio/
 |-
@@ -52,7 +52,7 @@
 | Devuelve un json con toda la información de las películas y series en la base de datos.
 |-
 |}
-3.- Detalles
+<h3>3.- Detalles</h3>
 {|class="wikitable" style="border-collapse:collapse;"
 !colspan="3"| GET &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; http://hbflix.tk/api/inicio/
 |-
@@ -77,7 +77,7 @@
 | Devuelve un json con toda la información de la película o serie seleccionada.
 |-
 |}
-4.- Perfil
+<h3>4.- Perfil</h3>
 {|class="wikitable" style="border-collapse:collapse;"
 !colspan="3"| GET &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; http://hbflix.tk/api/inicio/
 |-
