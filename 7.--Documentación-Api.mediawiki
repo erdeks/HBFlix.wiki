@@ -1,5 +1,5 @@
 1.- Login
-{| border="1" class="wikitable" style="border-collapse:collapse;"
+{|class="wikitable" style="border-collapse:collapse;"
 !colspan="3"| GET &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; http://hbflix.tk/api/login/{email}/{password}
 |-
 !colspan="3"| REQUEST (entrada ''plain text'')
@@ -25,5 +25,80 @@
 | email
 | string
 | Devuelve el email que usamos al registrarnos.
+|-
+|}
+2.- Pantalla Inicio
+{|class="wikitable" style="border-collapse:collapse;"
+!colspan="3"| GET &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; http://hbflix.tk/api/inicio/
+|-
+!colspan="3"| REQUEST (entrada ''plain text'')
+|-
+! Parametro
+! Valor
+! Comentario
+|-
+| -------
+| -------
+| Llamamos para que nos devuelva la información de las películas o series.
+|-
+!colspan="3"| RESPONSE (JSON)
+|-
+! Parametro
+! Valor
+! Comentario
+|-
+| Lista
+| json
+| Devuelve un json con toda la información de las películas y series en la base de datos.
+|-
+|}
+3.- Detalles
+{|class="wikitable" style="border-collapse:collapse;"
+!colspan="3"| GET &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; http://hbflix.tk/api/inicio/
+|-
+!colspan="3"| REQUEST (entrada ''plain text'')
+|-
+! Parametro
+! Valor
+! Comentario
+|-
+| id
+| Integer
+| Enviamos el id de la película o serie seleccionada.
+|-
+!colspan="3"| RESPONSE (JSON)
+|-
+! Parametro
+! Valor
+! Comentario
+|-
+| Lista
+| json
+| Devuelve un json con toda la información de la película o serie seleccionada.
+|-
+|}
+4.- Perfil
+{|class="wikitable" style="border-collapse:collapse;"
+!colspan="3"| GET &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; http://hbflix.tk/api/inicio/
+|-
+!colspan="3"| REQUEST (entrada ''plain text'')
+|-
+! Parametro
+! Valor
+! Comentario
+|-
+| id
+| Integer
+| Enviamos el id del usuario que se ha logeado.
+|-
+!colspan="3"| RESPONSE (JSON)
+|-
+! Parametro
+! Valor
+! Comentario
+|-
+| Lista
+| json
+| Devuelve un json con toda la información del usuario en cuestión.
 |-
 |}
