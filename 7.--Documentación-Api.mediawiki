@@ -1,0 +1,29 @@
+1.- Login
+{| border="1" class="wikitable" style="border-collapse:collapse;"
+!colspan="3"| GET &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; http://hbflix.tk/api/login/{email}/{password}
+|-
+!colspan="3"| REQUEST (entrada ''plain text'')
+|-
+! Parametro
+! Valor
+! Comentario
+|-
+| email
+| string
+| Correo electronico con el que nos registramos
+|-
+| password
+| string
+| Contraseña que pusimos al registrarnos
+|-
+!colspan="3"| RESPONSE (JSON)
+|-
+! Parametro
+! Valor
+! Comentario
+|-
+| email
+| string
+| Devuelve el email que usamos al registrarnos.
+|-
+|}
