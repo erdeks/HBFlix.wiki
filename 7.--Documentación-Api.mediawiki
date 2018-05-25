@@ -54,7 +54,7 @@
 |}
 <h3>3.- Detalles</h3>
 {|class="wikitable" style="border-collapse:collapse;"
-!colspan="3"| GET &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; http://hbflix.tk/api/inicio/
+!colspan="3"| GET &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; http://hbflix.tk/api/inicio/detalles/{id}
 |-
 !colspan="3"| REQUEST (entrada ''plain text'')
 |-
@@ -79,7 +79,7 @@
 |}
 <h3>4.- Perfil</h3>
 {|class="wikitable" style="border-collapse:collapse;"
-!colspan="3"| GET &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; http://hbflix.tk/api/inicio/
+!colspan="3"| GET &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; http://hbflix.tk/api/inicio/perfil/{id}
 |-
 !colspan="3"| REQUEST (entrada ''plain text'')
 |-
